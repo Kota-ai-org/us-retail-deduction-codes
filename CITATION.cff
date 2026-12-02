@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "US Retail Deduction Code Atlas"
+abstract: "Open dataset of 1,558 deduction and chargeback codes across 21 US retailers and CPG distributors, with plain English meanings, dispute portals, dispute windows, proof documents and common root causes."
+version: 1.0.0
+date-released: "2026-12-02"
+license: CC-BY-4.0
+url: "https://meetkota.ai/academy/retailer-deduction-codes"
+repository-code: "https://github.com/Kota-ai-org/us-retail-deduction-codes"
+authors:
+  - name: "Kota AI"
+    website: "https://meetkota.ai"
+keywords:
+  - retail deductions
+  - chargebacks
+  - supply chain
+  - cpg
+  - accounts receivable
+preferred-citation:
+  type: data
+  title: "US Retail Deduction Code Atlas"
+  version: 1.0.0
+  year: 2026
+  date-released: "2026-12-02"
+  url: "https://meetkota.ai/academy/retailer-deduction-codes"
+  repository-code: "https://github.com/Kota-ai-org/us-retail-deduction-codes"
+  license: CC-BY-4.0
+  authors:
+    - name: "Kota AI"
+      website: "https://meetkota.ai"

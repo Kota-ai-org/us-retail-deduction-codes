@@ -1,0 +1,171 @@
+{
+  "$schema": "https://datapackage.org/profiles/2.0/datapackage.json",
+  "name": "us-retail-deduction-codes",
+  "title": "US Retail Deduction Code Atlas",
+  "version": "1.0.0",
+  "description": "Open dataset of 1,558 deduction and chargeback codes across 21 US retailers and CPG distributors, with plain English meanings, dispute portals, dispute windows, proof documents and common root causes. Maintained by Kota AI.",
+  "homepage": "https://meetkota.ai/academy/retailer-deduction-codes",
+  "created": "2026-12-02",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Kota AI",
+      "path": "https://meetkota.ai",
+      "role": "author"
+    }
+  ],
+  "keywords": [
+    "retail deductions",
+    "chargebacks",
+    "supply chain",
+    "cpg",
+    "accounts receivable",
+    "walmart",
+    "target",
+    "open data"
+  ],
+  "resources": [
+    {
+      "name": "us-retail-deduction-codes-json",
+      "path": "data/us_retail_deduction_codes.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Unique, stable identifier for the record (retailer, code and name slug)."
+          },
+          {
+            "name": "retailer",
+            "type": "string",
+            "description": "Retailer or CPG distributor that issues the deduction or chargeback."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Reason code, prefix, suffix or identifier as the retailer uses it. Some retailers publish named charges without a numeric code."
+          },
+          {
+            "name": "official_name",
+            "type": "string",
+            "description": "Name of the deduction as the retailer or its documents label it."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Kota category for the deduction."
+          },
+          {
+            "name": "plain_english_meaning",
+            "type": "string",
+            "description": "Plain English explanation, written by Kota."
+          },
+          {
+            "name": "dispute_portal",
+            "type": "string",
+            "description": "Where or how the supplier disputes the deduction."
+          },
+          {
+            "name": "dispute_window",
+            "type": "string",
+            "description": "Time limit to dispute, as reported, including notes where the retailer does not publish one."
+          },
+          {
+            "name": "required_proof_docs",
+            "type": "array",
+            "description": "Documents usually needed to support a dispute."
+          },
+          {
+            "name": "common_root_causes",
+            "type": "array",
+            "description": "Typical operational causes of the deduction."
+          },
+          {
+            "name": "verified_date",
+            "type": "string",
+            "description": "Date the record was last checked (YYYY-MM-DD)."
+          }
+        ]
+      }
+    },
+    {
+      "name": "us-retail-deduction-codes-csv",
+      "path": "data/us_retail_deduction_codes.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "dialect": {
+        "header": true
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "id",
+            "type": "string",
+            "description": "Unique, stable identifier for the record (retailer, code and name slug)."
+          },
+          {
+            "name": "retailer",
+            "type": "string",
+            "description": "Retailer or CPG distributor that issues the deduction or chargeback."
+          },
+          {
+            "name": "code",
+            "type": "string",
+            "description": "Reason code, prefix, suffix or identifier as the retailer uses it. Some retailers publish named charges without a numeric code."
+          },
+          {
+            "name": "official_name",
+            "type": "string",
+            "description": "Name of the deduction as the retailer or its documents label it."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "Kota category for the deduction."
+          },
+          {
+            "name": "plain_english_meaning",
+            "type": "string",
+            "description": "Plain English explanation, written by Kota."
+          },
+          {
+            "name": "dispute_portal",
+            "type": "string",
+            "description": "Where or how the supplier disputes the deduction."
+          },
+          {
+            "name": "dispute_window",
+            "type": "string",
+            "description": "Time limit to dispute, as reported, including notes where the retailer does not publish one."
+          },
+          {
+            "name": "required_proof_docs",
+            "type": "string",
+            "description": "Documents usually needed to support a dispute. Multiple values are joined with '; '."
+          },
+          {
+            "name": "common_root_causes",
+            "type": "string",
+            "description": "Typical operational causes of the deduction. Multiple values are joined with '; '."
+          },
+          {
+            "name": "verified_date",
+            "type": "string",
+            "description": "Date the record was last checked (YYYY-MM-DD)."
+          }
+        ],
+        "primaryKey": "id"
+      }
+    }
+  ]
+}
